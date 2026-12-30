@@ -1,4 +1,4 @@
-## Definition of Done (DoD)
+# Definition of Done (DoD)
 - Visitor management features are implemented.
 - Visitor registration and verification are tested.
 - Digital visitor pass generation is completed.
